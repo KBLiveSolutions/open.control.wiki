@@ -2,7 +2,7 @@
 
 # Welcome to the open·control Wiki
 
-The open·control manual can be found [here](url=https://kblivesolutions.github.io/open.control/user_manual/). This Wiki is about the code of the device.
+The open·control manual can be found [here](https://kblivesolutions.github.io/open.control/user_manual/). This Wiki is about the code of the device.
 
 The open·control code is divided in 3 parts:
 - the firmware, that is uploaded on the controller itself
